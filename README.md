@@ -39,10 +39,6 @@ This report covers the comprehensive penetration testing engagement conducted ag
     
 
  * **HTTP Probing & WAF Detection (`curl`, `wafw00f`):** Used `curl` requests to inspect server headers and deployed `wafw00f` against the web application, confirming that no active Web Application Firewall (WAF) was deployed (`No WAF detected by the generic detection`).
-
-  
-  * **DNS Enumeration (`nslookup`, `dig`, `dnsrecon`):** Mapped authoritative name servers and mail exchange routing records (`mx1-hosting.jellyfish.systems`) hosted via web infrastructure (`server274.web-hosting.com`).
-    
    
 
 * **Attack Execution & SQL Injection Discovery:** 
